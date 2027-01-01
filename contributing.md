@@ -203,6 +203,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*World of Warships · Updated 2026-12-31 · Shared under the MIT License*
+*World of Warships · Updated 2027-01-01 · Shared under the MIT License*
 
-<!-- rev 2026-12-31 -->
+<!-- rev 2027-01-01 -->
